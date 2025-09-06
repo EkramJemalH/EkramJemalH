@@ -25,8 +25,9 @@ Always curious, always learning, and always growing.
 ---
 ## 📊 GitHub Stats
 
-![Ekram's GitHub Stats](https://github-readme-stats.vercel.app/api?EkramJemalH=EkramJemalH&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?EkramJemalH=EkramJemalH&layout=compact&theme=radical)
+![Ekram's GitHub Stats](https://github-readme-stats.vercel.app/api?username=EkramJemalH&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=EkramJemalH&layout=compact&theme=radical)
+
 ---
 
 ## 📌 Current Goals  
